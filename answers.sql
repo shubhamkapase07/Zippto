@@ -39,7 +39,13 @@ SELECT 100.0 * count(*) FILTER (WHERE n>=2) / count(*) AS repeat_pct FROM n;
 SELECT band, 100.0 * sum(refund_gmv) / sum(gmv) AS refund_rate_pct
 FROM read_csv_auto('outputs/since_launch_orders.csv') GROUP BY band;
 
--- Q10 and Q11 are raw-file quality counts; see outputs/results.json quality section.
+-- Q10: sum excess occurrences beyond the retained first order row.
+SELECT sum(n-1) AS duplicate_order_rows_removed
+FROM (SELECT count(*) AS n FROM read_csv_auto('1797833337810-zippto_night_owl_v1.1/orders.csv') GROUP BY order_id HAVING count(*)>1);
+
+-- Q11: raw timestamp rows stamped in UTC.
+SELECT count(*) AS utc_rows
+FROM read_csv_auto('1797833337810-zippto_night_owl_v1.1/orders.csv') WHERE ends_with(created_at,'Z');
 
 -- Q12: all assigned users are retained, so users with zero night orders count in the mean.
 SELECT experiment_group, avg(night_orders) AS night_orders_per_assigned_user
