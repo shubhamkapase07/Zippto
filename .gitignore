@@ -5,3 +5,4 @@ __pycache__/
 outputs/cleaned_orders.csv
 outputs/since_launch_orders.csv
 outputs/experiment_users.csv
+!docs/data.json

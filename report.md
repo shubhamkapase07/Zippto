@@ -89,7 +89,7 @@ The fading relative lift is evidence against treating the initial response as a 
 
 ## Dashboard (M5)
 
-Run `streamlit run dashboard.py`. It provides city, day/night, week and experiment-group filters; headline orders, GMV, AOV, contribution/order, repeat and on-time metrics; city × hour-band margin; weekly order trend; experiment arm summary; and a downloadable aggregate drill-down. The public dashboard uses aggregate cells only and includes no customer or order records. `outputs/` files are the dashboard’s data source.
+The interactive dashboard provides city, day/night, week and experiment-group filters; headline orders, GMV, AOV, contribution/order, repeat and on-time metrics; city × hour-band margin; experiment arm summary; and aggregate drill-down. The public dashboard uses aggregate cells only and includes no customer or order records. Its source is `docs/index.html`; local Streamlit version: `streamlit run dashboard.py`.
 
 ## AI judgment (M7)
 

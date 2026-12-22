@@ -24,4 +24,4 @@ Place the provided `1797833337810-zippto_night_owl_v1.1/` dataset folder beside 
 
 All timestamps are normalized to Asia/Kolkata before classifying the 00:00–04:00 window. A delivered order is one unique, non-test, delivered order ID with a recognized city and parseable timestamp. Refund rows are linked by the original order ID plus `-R`. For contribution margin, store-night cost is accrued for every enabled store for every calendar night from launch through the last observed order date, including nights with no orders, and allocated to that city’s night orders. Assigned-user experiment metrics include all 42,000 assigned customers, including customers with no post-launch orders.
 
-The dashboard still needs a public Streamlit deployment to create a login-free live link.
+Dashboard source: `docs/index.html`; GitHub Actions publishes it to GitHub Pages at `https://shubhamkapase07.github.io/Zippto/` after Pages is enabled for the repository. Streamlit source remains available via `streamlit run dashboard.py` for local use.
