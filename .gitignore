@@ -1,0 +1,7 @@
+__pycache__/
+.DS_Store
+1797833337810-zippto_night_owl_v1.1/
+*.zip
+outputs/cleaned_orders.csv
+outputs/since_launch_orders.csv
+outputs/experiment_users.csv
